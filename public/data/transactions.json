@@ -1,0 +1,45 @@
+[
+  {
+    "id": "T0001",
+    "customerId": "C001",
+    "customerName": "Alice Johnson",
+    "amount": 120.45,
+    "date": "2025-06-12"
+  },
+  {
+    "id": "T0002",
+    "customerId": "C001",
+    "customerName": "Alice Johnson",
+    "amount": 75.1,
+    "date": "2025-07-03"
+  },
+  {
+    "id": "T0003",
+    "customerId": "C001",
+    "customerName": "Alice Johnson",
+    "amount": 210.0,
+    "date": "2025-08-21"
+  },
+
+  {
+    "id": "T0004",
+    "customerId": "C002",
+    "customerName": "Bob Smith",
+    "amount": 52.0,
+    "date": "2025-06-09"
+  },
+  {
+    "id": "T0005",
+    "customerId": "C002",
+    "customerName": "Bob Smith",
+    "amount": 99.99,
+    "date": "2025-07-18"
+  },
+  {
+    "id": "T0006",
+    "customerId": "C002",
+    "customerName": "Bob Smith",
+    "amount": 130.0,
+    "date": "2025-08-02"
+  }
+]
